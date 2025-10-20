@@ -650,6 +650,14 @@ models:
             tags: ['tuva_dqi_sev_1', 'dqi']
         - unique:
             tags: ['tuva_dqi_sev_1', 'dqi']
+  - name: int_medical_claim
+    columns:
+      - name: claim_id
+        tests:
+        - not_null:
+            tags: ['tuva_dqi_sev_1', 'dqi']
+        - unique:
+            tags: ['tuva_dqi_sev_1', 'dqi']
 ### staging
   - name: stg_canvas_billing_line_item_modifier
     columns:
@@ -804,6 +812,30 @@ models:
         - unique:
             tags: ['tuva_dqi_sev_1', 'dqi']
   - name: stg_canvas_staff
+    columns:
+      - name: id
+        tests:
+        - not_null:
+            tags: ['tuva_dqi_sev_1', 'dqi']
+        - unique:
+            tags: ['tuva_dqi_sev_1', 'dqi']
+  - name: stg_canvas_claim
+    columns:
+      - name: id
+        tests:
+        - not_null:
+            tags: ['tuva_dqi_sev_1', 'dqi']
+        - unique:
+            tags: ['tuva_dqi_sev_1', 'dqi']
+  - name: stg_canvas_line_item
+    columns:
+      - name: id
+        tests:
+        - not_null:
+            tags: ['tuva_dqi_sev_1', 'dqi']
+        - unique:
+            tags: ['tuva_dqi_sev_1', 'dqi']
+  - name: stg_canvas_claim_coverage
     columns:
       - name: id
         tests:

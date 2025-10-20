@@ -26,3 +26,8 @@ sources:
      - name: api_practicelocation
      - name: api_prescription
      - name: api_staff
+     - name: quality_and_revenue_claimlineitem
+     - name: quality_and_revenue_claim
+     - name: quality_and_revenue_claimcoverage
+     - name: quality_and_revenue_claimprovider
+     - name: quality_and_revenue_lineitemdiagnosiscode
